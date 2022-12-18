@@ -9,7 +9,7 @@
 * User can update a new spot. (Authentication required)
 * User can delete a spot. (Authentication required)
 
-* Reviews
+# Reviews
 * User can get reviews by a spot ID.
 * User can create a review for a spot that is not theirs. (Authentication required)
 * User can delete their review. (Authentication required)
