@@ -1,16 +1,25 @@
-store = {
+(({    store = {
         session: {},
         spots: {
             [spotId]: {
                 spotData
             }
         },
+        userSpots: {
+            [spotId]: {
+                spotData
+            }
+        },
+        spotDetails: {
+            spotData,
+            spotImages: [imagesData]
+        },
         reviews: {
             [reviewId]: {
-                reviewData,
                 User: {
                     userData
-                }
+                },
+                reviewData,
             }
         }
-    }
+    }}))
