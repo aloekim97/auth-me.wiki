@@ -1,4 +1,4 @@
-state = {
+`state = {
     session: {
         user: {
             id,
@@ -93,4 +93,4 @@ state = {
             }
         }
     }
-}
+}`
